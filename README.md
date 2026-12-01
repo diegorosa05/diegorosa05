@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/diegorosa05/diegorosa05/main/banner.svg" width="960" alt="Diego Rosa — Design, produto e IA" />
+  <img src="https://raw.githubusercontent.com/diegorosa05/diegorosa05/main/banner.svg?v=monochrome" width="960" alt="Diego Rosa — Design, produto e IA" />
 </p>
 
 ## Sobre mim
