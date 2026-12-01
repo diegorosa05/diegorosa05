@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/diegorosa05/diegorosa05/main/banner.svg" width="960" alt="Diego Rosa — Design, produto e IA" />
+</p>
 
-<!--
-**diegorosa05/diegorosa05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+Sou Diego, designer de produto com experiência em liderança criativa e marketing. Trabalho com **fintech, interfaces e automações com IA**, da ideia ao lançamento.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+| Projeto | O que faz |
+| :--- | :--- |
+| **[Spirit OTC](https://usespirit.xyz/)** | Compra e venda de USDT e Bitcoin via Pix. |
+| **[NekoKillers](https://www.nekokillers.xyz/)** | Processamento de pagamentos para negócios digitais. |
+| **[Spin](https://usespinfin.com/)** | Soluções tributárias para empresas. |
+
+[Explorar meus repositórios →](https://github.com/diegorosa05?tab=repositories)
